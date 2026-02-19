@@ -3,7 +3,7 @@ name: rezoning-transformation-design
 description: Design comprehensive rezoning strategies that use zoning as a transformation tool - not merely regulation but a mechanism for creating new neighborhoods.
 license: MIT
 metadata:
-  version: 1.0.4846
+  version: 1.0.4847
   author: sethmblack
 repository: https://github.com/sethmblack/paks-skills
 keywords:
